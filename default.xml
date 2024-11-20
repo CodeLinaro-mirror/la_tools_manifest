@@ -11,7 +11,8 @@
            review="https://android-review.googlesource.com/" />
   <default revision="master"
            remote="aosp"
-           sync-j="4" />
+    sync-j="4" />
+  <superproject name="tools/superproject" remote="aosp" revision="fetch_artifact-dev"/>
   <!-- build projects -->
   <project path="fetch_artifact" name="tools/fetch_artifact" >
   </project>
